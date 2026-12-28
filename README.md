@@ -32,6 +32,8 @@ lake build
 
 ## Status
 
+This repository is archived. The work goes on in [interactor-motion-guest](https://github.com/V-Sekai-fire/interactor-motion-guest).
+
 The `guest` workflow builds `motion.elf` and compares its translated and interpreted runs. Releases come from `interactor-motion-guest`.
 
 ## Licence
