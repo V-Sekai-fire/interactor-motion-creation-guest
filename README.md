@@ -1,6 +1,8 @@
-# interactor-motion-guest
+# interactor-motion-creation-guest
 
 Text-to-motion and style-driven motion models run on the sandbox's ggml runtime as a guest program, for fitting a dress in motion.
+
+This repository is a fork of [interactor-motion-guest](https://github.com/V-Sekai-fire/interactor-motion-guest), and it builds the same `motion.elf`.
 
 ## What it is for
 
@@ -21,6 +23,10 @@ The route table builds on its own:
 cd routes
 lake build
 ```
+
+## Status
+
+The `guest` workflow builds `motion.elf` and compares its translated and interpreted runs. Releases come from `interactor-motion-guest`.
 
 ## Licence
 
